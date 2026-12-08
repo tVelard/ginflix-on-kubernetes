@@ -1,0 +1,36 @@
+# Fichiers et dossiers caches : cles SSH, kubeconfig, historiques, caches
+.*
+!.gitignore
+
+snap/
+
+# Secrets possibles
+*.pem
+*.key
+*.p12
+*.kdbx
+*.env
+id_rsa*
+id_ed25519*
+
+# Fichiers lourds
+*.iso
+*.qcow2
+*.vmdk
+*.ova
+
+# Sauvegardes d'editeur
+*.save
+*~
+
+# Fichiers locaux hors projet
+bb1.yaml
+bb2.yaml
+nginx-pod.yaml
+nginx-lb.yaml
+patch-nginx-service.yaml
+curl
+kind
+*.json
+config.env
+rendered/

@@ -1,0 +1,11 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+- role: control-plane
+- role: worker
+- role: worker
+networking:
+  disableDefaultCNI: true # Disable the default Container Network Interface (CNI); 
+                          # implies that a custom CNI plugin will be installed later
+  podSubnet: "${POD_SUBNET}" # Define the IP address range for Pods within the cluster
+  serviceSubnet: "${SERVICE_SUBNET}" # Define the IP address range for Services within the cluster

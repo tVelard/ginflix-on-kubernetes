@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: ginflix2
+data:
+  KEYCLOAK_CLIENT_ID: "ginflix2"
+  KEYCLOAK_REALM: "ginflix"
+  KEYCLOAK_HOST: "${IDP_HOST}"
+  GARAGE_BUCKET: "ginflix2"
+  GARAGE_ENDPOINT: "${S3_HOST}"
+  MONGO_URI: "mongodb://mongo-0.mongo.ginflix2.svc.cluster.local:27017,mongo-1.mongo.ginflix2.svc.cluster.local:27017,mongo-2.mongo.ginflix2.svc.cluster.local:27017/ginflix?replicaSet=rs0"
